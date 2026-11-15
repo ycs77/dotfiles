@@ -1,5 +1,10 @@
 # Lucas Yang's WSL Initialization Guide
 
+## Files location
+
+* `.wslconfig` => Windows `C:\Users\[user]\.wslconfig`
+* `.bash_aliases` => WSL `~/.bash_aliases`
+
 ## [Windows] Installation
 
 ```sh
@@ -35,15 +40,6 @@ chmod 400 ~/.ssh/*
 chmod 700 ~/.ssh
 ```
 
-## [WSL] Disable IPv6
-
-Disable IPv6 to resolve the issue of WSL being unable to connect to Composer server:
-
-```sh
-echo -e "net.ipv6.conf.all.disable_ipv6 = 1\nnet.ipv6.conf.default.disable_ipv6 = 1" | sudo tee /etc/sysctl.d/99-disable-ipv6.conf
-sudo sysctl --system
-```
-
 ## [WSL] Install Essential Packages
 
 ```sh
@@ -74,13 +70,6 @@ npm install -g npm@latest
 # Uninstall corepack for <= Node.js 24
 npm uninstall -g corepack
 npm install -g yarn pnpm @antfu/ni --allow-scripts=pnpm,yarn
-
-# Node.js force IPv4 DNS resolution
-cat << 'EOF' >> ~/.bashrc
-
-# Node.js force IPv4 DNS resolution to prevent network issues
-export NODE_OPTIONS="--dns-result-order=ipv4first"
-EOF
 
 # Install PHP
 sudo add-apt-repository ppa:ondrej/php -y
