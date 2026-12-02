@@ -1,0 +1,11 @@
+[tools]
+node = "26"
+npm = "latest"
+yarn = "1"
+pnpm = "latest"
+"npm:@antfu/ni" = "latest"
+"npm:typescript" = "6"
+"npm:typescript-language-server" = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]

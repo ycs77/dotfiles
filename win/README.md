@@ -24,7 +24,7 @@ winget install --id=7zip.7zip -e
 
 # Development tools
 winget install --id=Microsoft.WindowsTerminal -e
-winget install --id=CoreyButler.NVMforWindows -e
+winget install --id=jdx.mise -e
 winget install --id=Git.Git -e
 winget install --id=GitHub.cli -e
 winget install --id=LeNgocKhoa.Laragon -v "6.0.0" -e
@@ -42,16 +42,22 @@ winget install --id=Discord.Discord -e
 winget install --id=NickeManarin.ScreenToGif -e
 ```
 
-## Install Node.js Packages
+## Setup mise
+
+Add mise shims to your Windows user `Path` in PowerShell so mise-managed tools work across Git Bash, PowerShell, CMD, and IDEs:
+
+```powershell
+$shims = "$env:LOCALAPPDATA\mise\shims"
+$path = [Environment]::GetEnvironmentVariable("Path", "User")
+if (($path -split ";") -notcontains $shims) {
+  [Environment]::SetEnvironmentVariable("Path", (($shims, $path | Where-Object { $_ }) -join ";"), "User")
+}
+```
+
+Install configured tools:
 
 ```sh
-nvm install 26
-nvm use 26
-# Install Package Managers
-npm install -g npm@latest
-# Uninstall corepack for <= Node.js 24
-npm uninstall -g corepack
-npm install -g yarn pnpm @antfu/ni --allow-scripts=pnpm,yarn
+mise install
 ```
 
 ## Install Mole

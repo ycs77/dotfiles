@@ -60,16 +60,11 @@ sudo apt update
 sudo apt install -y git
 git --version
 
-# Install Node.js
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+# Install mise
+curl https://mise.run | sh
+echo -e '\n# mise\neval "$(/home/lucas/.local/bin/mise activate bash)"' >> ~/.bashrc
 source ~/.bashrc
-nvm install 26
-nvm alias default 26
-# Install Package Managers
-npm install -g npm@latest
-# Uninstall corepack for <= Node.js 24
-npm uninstall -g corepack
-npm install -g yarn pnpm @antfu/ni --allow-scripts=pnpm,yarn
+mise install
 
 # Install PHP
 sudo add-apt-repository ppa:ondrej/php -y
