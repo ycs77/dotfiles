@@ -10,6 +10,9 @@ pnpm = "latest"
 "npm:typescript" = "6"
 "npm:typescript-language-server" = "latest"
 
+# Python & package managers
+uv = "latest"
+
 # Popular AI tools
 claude = "latest"
 codex = "latest"
@@ -19,3 +22,4 @@ herdr = { version = "latest", postinstall = "herdr integration install claude &&
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
+python.uv_venv_auto = "source"
