@@ -1,11 +1,21 @@
 [tools]
+# Node.js & package managers
 node = "26"
 npm = "latest"
 yarn = "1"
 pnpm = "latest"
+
+# npm global packages
 "npm:@antfu/ni" = "latest"
 "npm:typescript" = "6"
 "npm:typescript-language-server" = "latest"
+
+# Popular AI tools
+claude = "latest"
+codex = "latest"
+antigravity-cli = "latest"
+oh-my-pi = "latest"
+herdr = { version = "latest", postinstall = "herdr integration install claude && herdr integration install codex && herdr integration install antigravity-cli && herdr integration install omp" }
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
