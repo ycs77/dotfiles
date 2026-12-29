@@ -25,7 +25,3 @@ cd terminal-wallpaper
 ```
 
 Set up a script to automatically change the terminal wallpaper at startup. Double-click `startup-install.cmd` to run it.
-
-## Reference
-
-* [doggy8088/git-setup](https://github.com/doggy8088/git-setup)
