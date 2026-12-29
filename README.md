@@ -12,7 +12,6 @@ I am using OS Windows 11 and the terminal is Git Bash.
 * `herdr-config.toml` => `C:\Users\[user]\AppData\Roaming\config\herdr\config.toml`
 * `mise-config.toml` => `C:\Users\[user]\.config\mise\config.toml`
 * `windows-terminal-settings.json` (partial settings config) => `C:\Users\[user]\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json`
-* `.claude/settings.json` => `C:\Users\[user]\.claude\settings.json`
 
 ## Setup Terminal Wallpaper
 
