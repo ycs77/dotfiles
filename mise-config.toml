@@ -7,6 +7,9 @@ pnpm = "latest"
 
 # npm global packages
 "npm:@antfu/ni" = "latest"
+
+# Language servers
+"npm:intelephense" = "latest"
 "npm:typescript" = "6"
 "npm:typescript-language-server" = "latest"
 
