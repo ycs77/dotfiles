@@ -28,6 +28,22 @@ sudo vim /etc/sudoers.d/[username]
 [username] ALL=(ALL) NOPASSWD:ALL
 ```
 
+## [WSL] Setup Windows Fonts
+
+```sh
+# Add Windows fonts to fontconfig
+sudo tee /etc/fonts/local.conf > /dev/null << 'EOF'
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+<fontconfig>
+  <dir>/mnt/c/Windows/Fonts</dir>
+</fontconfig>
+EOF
+
+# Refresh font cache
+fc-cache -fv
+```
+
 ## [WSL] Share Configuration Files
 
 ```sh
