@@ -11,8 +11,6 @@
 	branch = auto
 [help]
 	autocorrect = 30
-[credential]
-	helper = wincred
 [alias]
 	cf = config
 	cfl = config --list
