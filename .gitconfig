@@ -17,7 +17,7 @@
 	s = status
 	a = add .
 	l = log --oneline --graph --date-order
-	la = log --oneline --graph --date-order --all
+	la = log --oneline --graph --date-order --exclude='refs/*/checkpoints/*' --all
 	last = log -1 HEAD
 	c = commit
 	cm = commit -m
