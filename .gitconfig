@@ -10,7 +10,7 @@
 	status = auto
 	branch = auto
 [help]
-	autocorrect = 30
+	autocorrect = never
 [alias]
 	cf = config
 	cfl = config --list
