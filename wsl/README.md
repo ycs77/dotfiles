@@ -77,14 +77,13 @@ sudo apt install -y git
 git --version
 
 # Install mise
-curl https://mise.run | sh
+curl -fsSL https://mise.run | sh
 echo -e '\n# mise\neval "$(/home/lucas/.local/bin/mise activate bash)"' >> ~/.bashrc
 source ~/.bashrc
 mise install
 
 # Install PHP
-sudo add-apt-repository ppa:ondrej/php -y
-sudo apt update
+curl -fsSL https://packages.sury.org/php/README.txt | bash
 sudo apt install -y \
   php8.5-cli \
   php8.5-fpm \
