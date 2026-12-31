@@ -4,13 +4,13 @@ I am using OS Windows 11 and the terminal is Git Bash.
 
 ## Files location
 
-* `.gitconfig` => `C:\Users\[user]\.gitconfig`
-* `.bash_profile` => `C:\Users\[user]\.bash_profile`
-* `.bashrc` => `C:\Users\[user]\.bashrc`
-* `.bash_aliases` => `C:\Users\[user]\.bash_aliases`
-* `.gnupg/gpg-agent.conf` => `C:\Users\[user]\.gnupg\gpg-agent.conf`
-* `mise-config.toml` => `C:\Users\[user]\.config\mise\config.toml`
-* `windows-terminal-settings.json` (partial settings config) => `C:\Users\[user]\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json`
+- `.gitconfig` => `%USERPROFILE%\.gitconfig`
+- `.bash_profile` => `%USERPROFILE%\.bash_profile`
+- `.bashrc` => `%USERPROFILE%\.bashrc`
+- `.bash_aliases` => `%USERPROFILE%\.bash_aliases`
+- `.gnupg/gpg-agent.conf` => `%USERPROFILE%\.gnupg\gpg-agent.conf`
+- `mise-config.toml` => `%USERPROFILE%\.config\mise\config.toml`
+- `windows-terminal-settings.json` (partial settings config) => `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json`
 
 ## Setup Terminal Wallpaper
 
